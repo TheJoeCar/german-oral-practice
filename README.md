@@ -31,10 +31,18 @@ Keys: `space` reveal/next · `1 2 3` rate · `←` back · `R` restart · `T` he
 
 ## Updating the script
 
-Edit the document as usual — **no special tags needed**. The app finds sections and `J:`/`C:` lines
-itself. Then open **Import** and either drop the `.docx` (or `.txt`/`.md`), or paste the text.
-You get a preview table (sections, line counts, warnings) before it replaces the current script.
-Your ratings are keyed to each line's text, so unchanged lines keep their score.
+The script lives in **`script.txt`** in this repo, and the site loads that file. To change it for
+everyone (both of you, no deploy commands):
+
+1. Open <https://github.com/TheJoeCar/german-oral-practice/edit/main/script.txt> (also linked as
+   **Edit shared script** on the site's *Script* and *Import* tabs). You need write access to the repo.
+2. Edit the text, then **Commit changes**. The site picks it up within about a minute — reload the page.
+
+**No special tags needed** — the app finds sections and `J:`/`C:` lines itself (rules below). Before
+committing a big change you can paste it into **Import** on the site to preview it in your own browser.
+
+Each browser remembers an imported script, so if yours differs from the shared one the site offers
+**Use the shared script**. Your ratings are keyed to each line's text, so unchanged lines keep their score.
 
 Rules the parser follows:
 
@@ -50,10 +58,12 @@ Rules the parser follows:
 Consecutive lines by the same speaker are joined into one turn, so a `C:` line followed by another
 `C:` line means Cade speaks twice without Joe replying — the preview warns you about those.
 
-To refresh the copy that ships inside `index.html` after editing the document:
+`index.html` carries an offline copy of `script.txt` for when the app is opened from disk. It's only a
+fallback — refresh it after editing `script.txt` (or to regenerate `script.txt` from a `.docx`):
 
 ```sh
-python3 sync-embedded.py "../German Oral Practice - Expanded.docx"
+python3 sync-embedded.py                               # script.txt -> index.html
+python3 sync-embedded.py "../German Oral Practice - Expanded.docx"  # .docx -> script.txt + index.html
 ```
 
 ## Spoken lines
@@ -64,7 +74,8 @@ voice), then pick it under *Settings → Voice*. Without one, the app works fine
 
 ## Files
 
-- `index.html` — page shell + the embedded default script
+- `script.txt` — the shared script (edit this on GitHub)
+- `index.html` — page shell + an offline copy of the script
 - `app.js` — the app (views, practice flow, progress, import)
 - `parser.js` — script parser and `.docx` reader (no dependencies)
 - `styles.css` — dark/light theme

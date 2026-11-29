@@ -298,6 +298,8 @@ textarea { width: 100%; min-height: 230px; padding: 12px; border-radius: 12px; b
 textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .card .controls { margin-top: 12px; }
 .current strong { font-size: 1.05rem; }
+.banner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; border-color: var(--nearly); }
+.banner .controls { margin-left: auto; }
 .preview-title { margin-bottom: 10px; }
 .preview { font-size: .9rem; }
 .preview tr.ok td:first-child { color: var(--accent); font-weight: 700; }

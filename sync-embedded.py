@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Re-embed the default oral script into index.html.
+"""Refresh the script that ships with the app.
 
-    python3 sync-embedded.py "/path/to/German Oral Practice - Expanded.docx"
-    python3 sync-embedded.py notes.txt
+    python3 sync-embedded.py                       # script.txt -> offline copy in index.html
+    python3 sync-embedded.py "/path/to/script.docx"  # .docx -> script.txt, then the above
+    python3 sync-embedded.py notes.txt             # .txt/.md -> script.txt, then the above
 
-A .docx is converted with the same rules the app uses for uploads (see
-parser.js); a .txt/.md file is embedded verbatim. You normally do not need
-this: the app's Import tab does the same thing in the browser. It only keeps
-the bundled copy in git up to date.
+script.txt is the shared script the site loads, and the file to edit on GitHub.
+Running this with no argument only updates the offline copy in index.html, which
+is used when the app is opened from disk instead of the hosted site. A .docx is
+converted with the same rules the app uses for uploads (see parser.js).
 """
 import re
 import sys
@@ -17,6 +18,7 @@ import xml.etree.ElementTree as ET
 
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 INDEX = Path(__file__).resolve().parent / 'index.html'
+SCRIPT = Path(__file__).resolve().parent / 'script.txt'
 BLOCK = re.compile(r'(<script id="default-script" type="text/plain">)(.*?)(</script>)', re.S)
 
 
@@ -83,21 +85,25 @@ def docx_to_text(path):
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    src = Path(sys.argv[1])
-    if src.suffix.lower() in ('.txt', '.md'):
+    src = Path(sys.argv[1]) if len(sys.argv) == 2 else None
+    if src is None:
+        text = SCRIPT.read_text(encoding='utf-8')
+    elif src.suffix.lower() in ('.txt', '.md'):
         text = src.read_text(encoding='utf-8')
     else:
         text = docx_to_text(src)
     if re.search(r'</script', text, re.I):
         sys.exit('refusing to embed: text contains </script')
+    text = text.strip('\n') + '\n'
+    if src is not None and src.resolve() != SCRIPT.resolve():
+        SCRIPT.write_text(text, encoding='utf-8')
+        print(f'wrote {src.name}: {len(text.splitlines())} lines -> {SCRIPT.name}')
     html = INDEX.read_text(encoding='utf-8')
     new, n = BLOCK.subn(lambda m: m.group(1) + '\n' + text.strip('\n') + '\n' + m.group(3), html, count=1)
     if not n:
         sys.exit('default-script block not found in ' + str(INDEX))
     INDEX.write_text(new, encoding='utf-8')
-    print(f'embedded {src.name}: {len(text.splitlines())} lines -> {INDEX.name}')
+    print(f'{SCRIPT.name} -> {INDEX.name} ({len(text.splitlines())} lines)')
 
 
 if __name__ == '__main__':

@@ -9,7 +9,7 @@
   const { parseScript, docxToText } = window.OralParser;
 
   // ------------------------------------------------------------------ config
-  const LS = { settings: 'oral.settings.v1', progress: 'oral.progress.v1', script: 'oral.script.v1' };
+  const LS = { settings: 'oral.settings.v1', progress: 'oral.progress.v1', script: 'oral.script.v1', scriptSeen: 'oral.script.seen.v1' };
   const DEFAULTS = {
     role: 'J',            // who you practise as
     showEnglish: true,    // show English glosses
@@ -23,7 +23,11 @@
   // The conversation in the real exam has to fill this window (see "Timing" in the script).
   const EXAM = { topics: 2, minMin: 5.5, maxMin: 7.5, tutorQuestions: 3 };
   const NAMES = { J: 'Joe', C: 'Cade', T: 'Tutor' };
+  // Offline copy, used only when script.txt can't be fetched (e.g. opened from disk).
   const DEFAULT_TEXT = document.getElementById('default-script').textContent;
+  // The shared script lives in the repo; this page is where it gets edited.
+  const EDIT_URL = 'https://github.com/TheJoeCar/german-oral-practice/edit/main/script.txt';
+  let hostedText = null;
 
   // ------------------------------------------------------------------ storage
   const store = {
@@ -87,6 +91,7 @@
     cards: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10"/><path d="M7 13h6"/>',
     book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
     user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+    edit: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
     copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
     ear: '<path d="M6 8.5a6 6 0 0 1 12 0c0 3-2 4-3 5.5s-1 4-3 4.5"/><path d="M9 8.5a3 3 0 0 1 6 0"/>',
     mic: '<rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v4"/>',
@@ -129,8 +134,33 @@
       const doc = parseScript(custom.text, { name: custom.name || 'Imported script', importedAt: custom.importedAt });
       if (doc.sections.length) { S.script = doc; S.custom = custom; return; }
     }
-    S.script = parseScript(DEFAULT_TEXT, { name: 'Bundled script' });
+    S.script = parseScript(hostedText || DEFAULT_TEXT, { name: 'Shared script' });
     S.custom = null;
+  }
+  // The shared script is fetched separately so an edit on GitHub reaches everyone
+  // without the page itself changing. Falls back silently to the offline copy.
+  async function loadHosted() {
+    try {
+      const res = await fetch('script.txt?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) return;
+      const text = (await res.text()).trim();
+      if (!text) return;
+      const changed = text !== (hostedText || DEFAULT_TEXT).trim();
+      hostedText = text;
+      if (changed && !S.custom && !S.session && !S.deck) { loadScript(); render(); }
+    } catch (e) { /* offline or opened from disk */ }
+  }
+  // True when this browser is practising an import that differs from the shared script.
+  const hostedChanged = () => S.custom && hostedText && S.custom.text.trim() !== hostedText && store.get(LS.scriptSeen, '') !== hostedText;
+  function hostedBanner() {
+    if (!hostedChanged()) return null;
+    return h('div', { class: 'card current banner' },
+      h('div', null,
+        h('strong', null, 'The shared script has changed on the site.'),
+        h('div', { class: 'muted' }, 'You\'re still on a version imported into this browser. Switching keeps your ratings for every line that hasn\'t changed.')),
+      h('div', { class: 'controls' },
+        h('button', { class: 'btn btn-primary btn-sm', onclick: resetScript }, 'Use the shared script'),
+        h('button', { class: 'btn btn-ghost btn-sm', onclick: () => { store.set(LS.scriptSeen, hostedText); render(); } }, 'Keep my version')));
   }
   const dialogue = () => S.script.sections.filter(s => s.turns.length);
   const allCards = () => S.script.sections.reduce((out, s) => out.concat(s.cards.map(c => Object.assign({ sec: s }, c))), []);
@@ -399,6 +429,7 @@
       h('span', { class: 'res' }, fmtTime(x.secs), ' · ', h('b', { class: 'c-good' }, '✓ ' + x.counts[2]), ' ', h('b', { class: 'c-nearly' }, '~ ' + x.counts[1]), ' ', h('b', { class: 'c-missed' }, '✗ ' + x.counts[0]))));
 
     app.append(h('div', { class: 'page' },
+      hostedBanner(),
       h('section', { class: 'hero' },
         h('h1', {}, S.script.title || 'Oral practice'),
         S.script.subtitle ? h('p', { class: 'sub' }, S.script.subtitle) : null,
@@ -654,11 +685,14 @@
   function renderReference(app) {
     const info = S.custom
       ? 'Imported ' + (S.custom.importedAt ? fmtDate(S.custom.importedAt) : '') + ' from “' + S.custom.name + '”'
-      : 'Bundled version of the script';
+      : hostedText ? 'Shared script from the site' : 'Offline copy of the shared script';
     const page = h('div', { class: 'page narrow ref' },
+      hostedBanner(),
       h('div', { class: 'deck-head' },
         h('div', null, h('h1', {}, 'Script'), h('p', { class: 'muted' }, S.script.title, ' · ', info, ' · ', S.script.turnCount, ' dialogue lines')),
-        h('button', { class: 'btn btn-ghost', onclick: copyScript }, icon('copy', 16), 'Copy text')));
+        h('span', { class: 'controls' },
+          h('a', { class: 'btn btn-ghost', href: EDIT_URL, target: '_blank', rel: 'noopener', title: 'Opens script.txt on GitHub — edit, then commit' }, icon('edit', 16), 'Edit shared script'),
+          h('button', { class: 'btn btn-ghost', onclick: copyScript }, icon('copy', 16), 'Copy text'))));
     S.script.prefaceBlocks.forEach(renderBlock.bind(null, page));
     S.script.sections.forEach(sec => {
       const details = h('details', { open: sec.turns.length ? 'open' : null },
@@ -693,7 +727,7 @@
     }
   }
   function copyScript() {
-    const text = S.custom ? S.custom.text : DEFAULT_TEXT;
+    const text = S.custom ? S.custom.text : (hostedText || DEFAULT_TEXT);
     navigator.clipboard.writeText(text).then(() => toast('Script text copied'), () => toast('Clipboard blocked — select the text in the Import tab instead'));
   }
 
@@ -702,12 +736,14 @@
     const cur = h('div', { class: 'card current' },
       h('div', { class: 'kicker' }, 'Currently loaded'),
       h('div', null, h('strong', null, S.script.title || 'Untitled'), h('div', { class: 'muted' },
-        S.custom ? 'Imported ' + (S.custom.importedAt ? fmtDate(S.custom.importedAt) : '') + ' from “' + S.custom.name + '”' : 'Bundled version — generated from the .docx in this folder'),
+        S.custom ? 'Imported ' + (S.custom.importedAt ? fmtDate(S.custom.importedAt) : '') + ' from “' + S.custom.name + '”' : (hostedText ? 'Shared script from the site' : 'Offline copy of the shared script') + ' — edit it with “Edit shared script” below'),
         h('div', { class: 'pill-row' },
           h('span', { class: 'pill' }, S.script.dialogueCount + ' dialogue sections'),
           h('span', { class: 'pill' }, S.script.turnCount + ' J/C lines'),
           h('span', { class: 'pill' }, allCards().length + ' cards'))),
-      S.custom ? h('button', { class: 'btn btn-ghost btn-sm', onclick: resetScript }, 'Reset to bundled version') : null);
+      h('div', { class: 'controls' },
+        h('a', { class: 'btn btn-ghost btn-sm', href: EDIT_URL, target: '_blank', rel: 'noopener' }, icon('edit', 14), 'Edit shared script'),
+        S.custom ? h('button', { class: 'btn btn-ghost btn-sm', onclick: resetScript }, 'Use the shared script') : null));
 
     const ta = h('textarea', { id: 'imp-text', spellcheck: 'false', value: imp.text, placeholder: 'Paste the script here — or drop the .docx on the left.\n\n1. Personal info\nC: Hallo, wie geht\'s, Joe? (hi Joe, how are you?)\nJ: Mir geht es gut, danke. Und dir?' });
     ta.addEventListener('input', () => { imp.text = ta.value; imp.parsed = null; imp.name = ''; $('#imp-status').textContent = 'Text changed — parse it to preview.'; $('#imp-apply').disabled = true; });
@@ -722,7 +758,8 @@
 
     app.append(h('div', { class: 'page narrow' },
       h('h1', {}, 'Import a script'),
-      h('p', { class: 'lead' }, 'When the document changes, bring it here. The parser finds the sections and the ', h('code', null, 'J:'), ' / ', h('code', null, 'C:'), ' lines on its own — no tags needed.'),
+      h('p', { class: 'lead' }, 'To change the script for everyone, use ', h('a', { href: EDIT_URL, target: '_blank', rel: 'noopener' }, 'Edit shared script'), ' on GitHub. This tab is for trying a version in this browser only. The parser finds the sections and the ', h('code', null, 'J:'), ' / ', h('code', null, 'C:'), ' lines on its own — no tags needed.'),
+      hostedBanner(),
       cur,
       h('div', { class: 'import-grid' },
         h('div', { class: 'card' }, h('h2', null, '1 · Paste or upload'), drop, file, h('div', { class: 'or' }, 'or paste'), ta,
@@ -781,7 +818,8 @@
     loadScript();
     S.deck = null; S.session = null; S.view = 'home';
     render();
-    toast('Back to the bundled script');
+    store.del(LS.scriptSeen);
+    toast('Using the shared script');
   }
 
   // ---- settings
@@ -869,6 +907,7 @@
     $$('#tabs button').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
     $('#role-chip').addEventListener('click', goHome);
     render();
+    loadHosted().then(() => { if (hostedChanged() && S.view === 'home') render(); });
   }
   boot();
 })();
