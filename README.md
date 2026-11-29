@@ -2,6 +2,9 @@
 
 Offline web app for rehearsing the Joe & Cade dialogue. No build step, no dependencies.
 
+**Shared link:** <https://thejoecar.github.io/german-oral-practice/> — hosted on GitHub Pages,
+auto-deploys whenever `main` is pushed.
+
 **Open `index.html` in a browser** (double-click, or drag it into a browser window). Everything
 runs locally; progress and settings live in the browser's `localStorage`.
 
