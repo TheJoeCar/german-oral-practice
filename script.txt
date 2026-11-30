@@ -88,6 +88,9 @@ C: Ich mache keinen Sport — ich bin ein fauler Sack, deshalb gefällt es mir n
 J: Kein Problem! 
 4. Essen und Trinken (food and drink)
 Covers: favourite food and drink, the canteen, cooking skills, eating out, sweets
+Here it is with the roles the right way round:
+
+
 C: Sag mal, Joe — was ist dein Lieblingsessen? (tell me, Joe — what's your favourite food?)
 
 
@@ -100,34 +103,33 @@ C: Meins ist Pizza — aber ich esse auch gern Obst und Gemüse. Und was isst du
 J: Zum Frühstück esse ich meistens Brot mit Käse. Manchmal esse ich auch ein Ei. Und du? (for breakfast I eat bread with cheese most of the time. Sometimes I also eat an egg. And you?)
 
 
-C: Ich esse gern Müsli mit Joghurt und Obst. Isst du oft in der Mensa? (I like eating muesli with yoghurt and fruit. Do you often eat in the canteen?)
+C: Ich esse gern Müsli mit Joghurt und Obst. Kochst du gut?
+J: Ja, ich kann gut kochen, aber ich habe wenig Zeit. Und du? (yes, I can cook well, but I have little time. And you?)
+C: Ich kann nicht so gut kochen! Deshalb bestelle ich oft eine Pizza. (I can't cook so well! That's why I often order a pizza)
 
 
-J: Ja, in der Woche esse ich in der Mensa, denn das ist günstig und praktisch. Am Wochenende koche ich selbst. Kochst du gut? (yes, during the week I eat in the canteen, because that's cheap and practical. At the weekend I cook myself. Do you cook well?)
+J: Sehr lustig! Pizza schmeckt mir auch. Isst du oft in der Mensa?
 
 
-C: Ja, ich kann gut kochen, aber ich habe wenig Zeit. Und du? (yes, I can cook well, but I have little time. And you?)
+C: Ja, in der Woche esse ich in der Mensa, denn das ist günstig und praktisch. Am Wochenende koche ich selbst. (yes, during the week I eat in the canteen, because that's cheap and practical. At the weekend I cook myself)
 
 
-J: Ich kann nicht so gut kochen! Deshalb bestelle ich oft eine Pizza. (I can't cook so well! That's why I often order a pizza)
+J: Und was trinkst du gern?
 
 
-C: Sehr lustig! Pizza schmeckt mir auch. Und was trinkst du gern? (very funny! Pizza tastes good to me too. And what do you like drinking?)
+C: Ich trinke gern Tee, aber ich trinke lieber Kaffee — und am liebsten trinke ich Wasser, weil es gesund ist. Und du? (I like drinking tea, but I prefer coffee — and most of all I drink water, because it's healthy. And you?)
 
 
-J: Ich trinke gern Tee, aber ich trinke lieber Kaffee — und am liebsten trinke ich Wasser, weil es gesund ist. Und du? (I like drinking tea, but I prefer coffee — and most of all I drink water, because it's healthy. And you?)
+J: Ich trinke gern Saft, zum Beispiel Apfelsaft. Gehst du auch gern ins Restaurant? (I like drinking juice, for example apple juice. Do you also like going to restaurants?)
 
 
-C: Ich trinke gern Saft, zum Beispiel Apfelsaft. Gehst du auch gern ins Restaurant? (I like drinking juice, for example apple juice. Do you also like going to restaurants?)
+C: Ja, aber selten, weil es so teuer ist. (yes, but rarely, because it's so expensive)
 
 
-J: Ja, aber selten, weil es so teuer ist. (yes, but rarely, because it's so expensive)
+J: Das stimmt. Manchmal gehe ich am Wochenende ins Restaurant — aber nicht immer. (that's true. Sometimes I go to a restaurant at the weekend — but not always)
 
 
-C: Das stimmt. Manchmal gehe ich am Wochenende ins Restaurant — aber nicht immer. (that's true. Sometimes I go to a restaurant at the weekend — but not always)
-
-
-J: Alles klar! Mhh, jetzt habe ich schon Hunger! (all right! Mhh, now I'm already hungry!)
+C: Alles klar! Mhh, jetzt habe ich schon Hunger! (all right! Mhh, now I'm already hungry!)
 5. Familie (family)
 J: Sag mal, hast du Geschwister?
 
@@ -155,7 +157,7 @@ C: Auch nicht schlimm! Was machst du gern mit deiner Familie?
 
 J: Manchmal kochen wir zusammen. Und du, was machst du gern?
 
-C: Wir sehen zusammen Filme. Außerdem essen wir oft zusammen Abend.
+C: Wir sehen zusammen Filme. Außerdem essen wir oft zusammen abends.
 
 J: Das ist schön! Was musst du zu Hause machen?
 
@@ -194,7 +196,7 @@ J: Am Samstag und Sonntag kann ich bis zehn oder elf Uhr schlafen. Das finde ich
 
 C: Was machst du morgen?
 
-J: Morgen frühstücke ich zuerst, und dann gehe ich spazieren. Was machst du?
+J: Morgen frühstücke ich und lerne dann. Was machst du morgen?
 C: Ich muss ein bisschen lernen, und danach möchte ich einkaufen gehen.
 7. Notfall-Koffer (emergency kit — when you're stuck)
 Didn't understand?
