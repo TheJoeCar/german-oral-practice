@@ -101,9 +101,9 @@ C: Meins ist Pizza — aber ich esse auch gern Obst und Gemüse. Und was isst du
 J: Zum Frühstück esse ich meistens Brot mit Käse. Manchmal esse ich auch ein Ei. Und du? 
 
 
-C: Ich esse normalerweise müsli mit milch und obst, weil das sehr gesund ist. Das ist der beste Weg, den Tag zu beginnen. Kochst du gut?
-J: Ja, ich kann gut kochen, aber ich habe wenig Zeit. Und du? 
-C: Ich kann nicht so gut kochen! Deshalb bestelle ich oft eine Pizza. 
+C: Ich esse normalerweise Müsli mit Milch und Obst, weil das sehr gesund ist. Das ist der beste Weg, den Tag zu beginnen. Kochst du gut?
+J: Ja, ich kann gut kochen, aber ich habe wenig Zeit, deshalb bestelle ich oft Essen. Und du? 
+C: Ich kann nicht so gut kochen! Deswegen bestelle ich auch oft eine Pizza. 
 
 
 J: Sehr lustig! Pizza schmeckt mir auch. Isst du oft in der Mensa?
@@ -118,7 +118,9 @@ J: Und was trinkst du gern?
 C: Ich trinke gern Tee, aber lieber Kaffee, weil ich oft müde bin. Und was trinkst du gern? 
 
 
-J: Ich trinke gern Saft, zum Beispiel Apfelsaft. Gehst du auch gern ins Restaurant?
+J: Ich trinke gern Saft, zum Beispiel Apfelsaft, weil er gesund ist. 
+Außerdem,
+Gehst du gern ins Restaurant?
 
 
 C: Ja, aber selten, weil es teuer ist. 
