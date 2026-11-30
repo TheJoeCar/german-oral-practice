@@ -62,11 +62,12 @@ J: Ich lerne Deutsch, weil ich einmal in Deutschland arbeiten möchte. Und du?
 C: Ich lerne Deutsch, weil die Sprache sehr schön ist — und für meinen Lebenslauf!  
 J: Sehr praktisch! 
 C: In welchem Studienjahr bist du? Ich bin im dritten Studienjahr.
-J: Ebenfalls!
-Lernst du normalerweise am Morgen oder am Abend?
-Manchmal muss ich morgens lernen, aber ich lerne lieber abends, und du?
-Was möchtest du nach dem Studium machen? 
-Ich glaube, ich würde gerne einen Job bekommen. Ich brauche Geld, deshalb werde ich arbeiten. 
+J: Ich bin auch im dritten Studienjahr.
+C: Lernst du normalerweise am Morgen oder am Abend?
+J: Manchmal muss ich morgens lernen, aber ich lerne lieber abends, und du?
+C: [When do you study?]
+J: Was möchtest du nach dem Studium machen? 
+C: Ich glaube, ich würde gerne einen Job bekommen. Ich brauche Geld, deshalb werde ich arbeiten. 
 3. Hobbies and free time
 Covers: what you do in your free time, instruments, sport, weekends
 C: Was machst du gern in deiner Freizeit, Joe?  (what do you like doing in your free time?)
