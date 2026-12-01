@@ -118,9 +118,7 @@ J: Und was trinkst du gern?
 C: Ich trinke gern Tee, aber lieber Kaffee, weil ich oft müde bin. Und was trinkst du gern? 
 
 
-J: Ich trinke gern Saft, zum Beispiel Apfelsaft, weil er gesund ist. 
-Außerdem,
-Gehst du gern ins Restaurant?
+J: Ich trinke gern Saft, zum Beispiel Apfelsaft, weil er gesund ist.  Außerdem, Gehst du gern ins Restaurant?
 
 
 C: Ja, aber selten, weil es teuer ist. 
