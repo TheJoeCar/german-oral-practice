@@ -49,25 +49,19 @@ C: Hast du einen Job?  (do you have a job?)
 J: Nein, Mann. Ich bin arbeitslos.  (no way — I'm unemployed)
 C:  Schade, ich arbeite im Bahnhof.  (shame — I work at the train station)
 2. Mein Studium (university studies)
+Covers: degree subject, modules, timetable, why you're learning German
 C: Was studierst du, Joe?  (what do you study?)
 J: Ich studiere Informatik an der Universität Nottingham.
 C: Interessant! Wie findest du dein Studium?  (interesting! how do you find your studies?)
 J: Ich finde es spannend, aber manchmal schwierig. Und du, Cade — was studierst du?
 C: Ich studiere Neurowissenschaften, das ist wie Biologie und Psychologie zusammen. Das macht Spaß, weil der Professor klug und lustig ist. Außerdem studiere ich Deutsch.
-J: Ach so, ich auch! Wann hast du Deutsch? 
-C: Am Montag und am Mittwoch. Und du?  
+J: Ach so, ich auch! Wann hast du Deutsch?  (when do you have German classes?)
+C: Am Montag und am Mittwoch. Und du?  (Mondays and Wednesdays. The teacher is really nice. And you?)
 J: Ich habe Deutsch am Dienstag und am Donnerstag.
-C: Warum lernst du Deutsch? 
+C: Warum lernst du Deutsch?  (why are you learning German?)
 J: Ich lerne Deutsch, weil ich einmal in Deutschland arbeiten möchte. Und du?
-C: Ich lerne Deutsch, weil die Sprache sehr schön ist — und für meinen Lebenslauf!  
-J: Sehr praktisch! 
-C: In welchem Studienjahr bist du? Ich bin im dritten Studienjahr.
-J: Ich bin auch im dritten Studienjahr.
-C: Lernst du normalerweise am Morgen oder am Abend?
-J: Manchmal muss ich morgens lernen, aber ich lerne lieber abends, und du?
-C: [When do you study?]
-J: Was möchtest du nach dem Studium machen? 
-C: Ich glaube, ich würde gerne einen Job bekommen. Ich brauche Geld, deshalb werde ich arbeiten. 
+C: Ich lerne Deutsch, weil die Sprache sehr schön ist — und für meinen Lebenslauf!  (...and for my CV!)
+J: Sehr praktisch!  (very practical!)
 3. Hobbies and free time
 Covers: what you do in your free time, instruments, sport, weekends
 C: Was machst du gern in deiner Freizeit, Joe?  (what do you like doing in your free time?)
@@ -82,101 +76,54 @@ C: Und du? Spielst du ein Instrument?  (and you? do you play an instrument?)
 J: Nein, ich spiele kein Instrument, aber ich höre gern Musik. Normalerweise höre ich Musik abends.
 C: Was machst du am Wochenende?  (what do you do at the weekend?)
 J: Vielleicht gehe ich aus — ins Kino oder so. Und du?
-C: Ins Kino? Ich gehe auch gern ins Kino!  Am Wochenende gehe ich mit meiner Mutter einkaufen, weil wir Lebensmittel brauchen. 
-C: Treibst du auch Sport?
+C: Ins Kino? Ich gehe auch gern ins Kino!  Am Wochenende gehe ich mit meiner Mutter einkaufen. 
+C: Treibst du auch Sport, Joe?  (do you do sports too?)
 J: Ja, ich gehe zweimal pro Woche ins Fitnessstudio, und am Samstag spiele ich manchmal Fußball mit meinen Freunden. Und du?
-C: Ich mache keinen Sport — ich bin ein fauler Sack, deshalb gefällt es mir nicht. 
-J: Kein Problem! 
+C: Ich mache keinen Sport — ich bin ein fauler Sack, deshalb gefällt es mir nicht. (I don't do any sport — I'm a bit lazy)
+J: Kein Problem! (no problem — hobbies are supposed to be fun)
 4. Essen und Trinken (food and drink)
 Covers: favourite food and drink, the canteen, cooking skills, eating out, sweets
-C: Sag mal, Joe — was ist dein Lieblingsessen? 
-
-
-J: Mein Lieblingsessen ist Kaiserschmarrn. Und was ist deins? 
-
-
-C: Meins ist Pizza — aber ich esse auch gern Obst und Gemüse. Und was isst du gern zum Frühstück? 
-
-
-J: Zum Frühstück esse ich meistens Brot mit Käse. Manchmal esse ich auch ein Ei. Und du? 
-
-
-C: Ich esse normalerweise Müsli mit Milch und Obst, weil das sehr gesund ist. Das ist der beste Weg, den Tag zu beginnen. Kochst du gut?
-J: Ja, ich kann gut kochen, aber ich habe wenig Zeit, deshalb bestelle ich oft Essen. Und du? 
-C: Ich kann nicht so gut kochen! Deswegen bestelle ich auch oft eine Pizza. 
-
-
-J: Sehr lustig! Pizza schmeckt mir auch. Isst du oft in der Mensa?
-
-
-C: Ja, in der Woche esse ich in der Mensa, denn das ist günstig und praktisch. Am Wochenende koche ich zu Hause. 
-
-
-J: Und was trinkst du gern?
-
-
-C: Ich trinke gern Tee, aber lieber Kaffee, weil ich oft müde bin. Und was trinkst du gern? 
-
-
-J: Ich trinke gern Saft, zum Beispiel Apfelsaft, weil er gesund ist. 
-Außerdem,
-Gehst du gern ins Restaurant?
-
-
-C: Ja, aber selten, weil es teuer ist. 
-
-
-J: Das stimmt. Manchmal gehe ich am Wochenende ins Restaurant — aber nicht immer.
-
-
-C: Alles klar! Mhh, jetzt habe ich schon Hunger! 
+C: Sag mal, Joe — was ist dein Lieblingsessen?  (what's your favourite food?)
+J: Mein Lieblingsessen ist kaiserschmarrn, und mein Lieblingsgetränk ist [JOE'S FAVOURITE DRINK]. Und du?
+C: Mein Lieblingsessen ist Pizza — aber ich esse auch gern Obst und Gemüse.  (my favourite food is pizza, but I also like fruit and veg)
+J: Isst du oft in der Mensa?  (do you often eat in the canteen?)
+C: Ja, in der Woche esse ich in der Mensa, denn das ist günstig und praktisch. Am Wochenende koche ich zu Hause. Kochst du gut?  (in the week I eat in the canteen — cheap and practical. At weekends I cook at home. Do you cook well?)
+J: Ja, ich kann gut kochen, aber ich habe wenig Zeit. Und du?
+C: Ich kann nicht so gut kochen! Deshalb bestelle ich oft eine Pizza.  (I can't cook that well — only pasta! So I sometimes order a pizza)
+J: Sehr lustig,
+J: Und was trinkst du gern: Tee, Kaffee oder Wasser?
+C: Ich trinke gern Tee, aber ich trinke lieber Kaffee, weil ich oft müde bin. (I like tea, prefer coffee, like water best)
+J: Gehst du auch gern ins Restaurant?
+C: Ja, aber selten, denn das ist teuer.  (yes, but rarely — it's expensive)
+C: Und Süßigkeiten? Isst du gern Schokolade?  (and sweets? do you like chocolate?)
+J: Ja — vielleicht ein bisschen zu viel Schokolade! Ha ha. Ich weiß, das ist nicht gesund.
+C: Ich auch! Süßigkeiten sind einfach zu lecker.  (me too! sweets are just too tasty)
 5. Familie (family)
-J: Sag mal, hast du Geschwister?
-
-C: Cool, ja! Ich habe einen Bruder und eine Schwester. Und du?
-
-J: Nein, ich bin Einzelkind. Wie viele Personen gibt es in deiner Familie?
-
-C: In meiner Familie gibt es fünf Personen: meine Mutter, mein Vater, meine Geschwister und mich. Und bei dir?
-
-J: Das ist groß! Bei mir nur zwei: meine Mutter und ich. Wie alt ist deine Mutter?
-
-C: Meine Mutter ist achtundvierzig Jahre alt und mein Vater ist zweiundfünfzig. Und deine Mutter?
-
-J: Meine Mutter ist fünfzig.
-
-C: Ach so! Wo wohnt deine Familie?
-
-J: Meine Familie wohnt in London, aber ich wohne jetzt in Nottingham, weil ich hier studiere.
-
-C: Wirklich? Ich wohne immer noch zu Hause mit meiner Familie. Hast du Haustiere?
-
-J: Nein, leider habe ich keine Haustiere.
-
-C: Auch nicht schlimm! Was machst du gern mit deiner Familie?
-
-J: Manchmal kochen wir zusammen. Und du, was machst du gern?
-
-C: Wir sehen zusammen Filme. Außerdem essen wir oft zusammen abends.
-
-J: Das ist schön! Was musst du zu Hause machen?
-
-C: Ich muss mein Zimmer putzen und manchmal das Geschirr spülen. Das mache ich nicht gern! Und du?
-
-J: Ich muss auch mein Zimmer putzen, aber ich helfe gerne in der Küche. Was machst du am Wochenende mit deiner Familie?
-
-C: Am Wochenende besuchen wir meine Großeltern. Danach essen wir zusammen zu Mittag. Was machst du?
-
-J: Na ja, dieses Wochenende muss ich viel lernen, aber ich rufe meine Eltern am Sonntag an. Ich möchte nächste Woche nach Hause fahren.
-
-C: Ach so! Wie oft besuchst du deine Familie?
-
-J: Ich wohne nicht in der Nähe von meiner Familie, deshalb besuche ich sie nur einmal im Monat.
-
-C: Das ist okay. 
-
+Covers: siblings, family size, ages, where your family lives, pets, chores, visits
+J: Sag mal, hast du Geschwister, Cade?  (do you have siblings?)
+C: Ja, ich habe einen Bruder und eine Schwester. Und du?  (yes, I have a brother and a sister. And you?)
+J: Nein, ich bin Einzelkind. Wie viele Personen gibt es in deiner Familie?  (I'm an only child)
+C: In meiner Familie gibt es fünf Personen: meine Mutter, mein Vater, meine Geschwister und mich. Und bei dir?  (there are five of us: mum, dad, my siblings and me. And you?)
+J: Nur drei: meine Mutter, mein Vater und ich. Wie alt sind deine Eltern?
+C: Meine Mutter ist 50, und mein Vater ist 52 Jahre alt! Und deine?  (my mum is 50 and my dad is 'double nought' years old! ha ha. And yours?)
+J: Meine Mutter ist 48 Jahre alt und mein Vater ist 52.
+C: Ach so! Wo wohnt deine Familie?  (I see! Where does your family live?)
+J: Meine Familie wohnt in London. Ich wohne jetzt hier in Nottingham, weil ich studiere.
+C: Ich auch! Hast du Haustiere?  (do you have pets?)
+J: Nein, leider habe ich keine Haustiere. Was macht ihr gern zusammen?
+C: Manchmal kochen wir zusammen — ich helfe meiner Mutter gern. Und du, was machst du gern mit deiner Familie?  (we sometimes cook together — I like helping mum. And what do you like doing with your family?)
+J: Ich sehe mir gern Fotos und Videos von meiner Familie an. Außerdem essen wir oft zusammen zu Abend.
+C: Das ist schön! Was musst du zu Hause machen?  (what do you have to do at home (chores)?)
+J: Ich muss mein Zimmer putzen und manchmal das Geschirr spülen. Das mache ich nicht besonders gern! Und du?
+C: Ich muss auch mein Zimmer putzen, aber das Kochen mache ich gern.  (I have to tidy my room too, but I like the cooking)
+J: Wie oft besuchst du deine Familie?  (how often do you visit your family?)
+C: Ich fahre normalerweise einmal im Monat nach Hause, weil Derby nicht in der Nähe ist. Und du?  (I go home about once a month — Derby isn't exactly close. And you?)
+J: Ich besuche meine Familie auch einmal im Monat. Dieses Wochenende bleibe ich hier, aber ich rufe meine Eltern am Sonntag an. Nächstes Wochenende möchte ich nach Hause fahren — dann besuchen wir meine Großeltern und essen zusammen zu Mittag.
+C: Das ist toll!  (that's great!)
+Note: Logic: in the original script Cade's family suddenly lived in London (contradicting “Ich komme aus Derby”). Now it's consistent: Cade → Derby (5 people), Joe → London (3 people, only child). The train-station job stays with Joe, Cade stays unemployed.
 6. Alltag (daily routine)
-C: Wann stehst du gern auf?  (when do you like getting up?)
+Covers: getting up, breakfast, getting to uni, class times, bedtime, weekend sleep, tomorrow's plans
+C: Wann stehst du gern auf, Joe?  (when do you like getting up?)
 J: Normalerweise stehe ich um sieben Uhr auf, aber am Wochenende schlafe ich gern länger. Und du?
 C: Ich stehe um acht Uhr auf, weil mein Unterricht nicht so früh beginnt.  (I get up at eight because my classes don't start that early)
 J: Ach, das ist schön! Was isst du gern zum Frühstück?
@@ -184,20 +131,17 @@ C: Ich esse gern Brot mit Käse. Dazu trinke ich eine Tasse Kaffee. Und du?  (br
 J: Ich esse normalerweise Müsli und manchmal eine Banane.
 C: Lecker! Wann gehst du zur Universität?  (yummy! When do you go to uni?)
 J: Ich gehe normalerweise um halb neun zur Universität. Wie ist es bei dir?
-C: Ich fahre um neun Uhr mit dem Zug, weil ich weit weg wohne.
+C: Ich fahre mit dem Zug, weil ich ein bisschen weit weg wohne.  (I take the bus because I live a bit far away)
 J: Wann beginnt dein Unterricht?
-C: Mein Unterricht beginnt um zehn Uhr, aber manchmal habe ich schon um neun Uhr Unterricht.  
+C: Mein Unterricht beginnt um zehn Uhr, aber manchmal habe ich schon um neun Uhr Unterricht.  (my classes start at ten, but sometimes at nine already)
 J: Oh, das ist früh! Und du — wann gehst du normalerweise ins Bett?
-C: Ich gehe immer um zehn Uhr ins Bett, weil ich immer müde bin. Und du?  
+C: Ich gehe immer um zehn Uhr ins Bett, weil ich immer müde bin. Und du?  (always at ten because I'm always tired. And you?)
 J: Ich gehe um halb zwölf ins Bett. Musst du jeden Tag früh aufstehen?
-C: Ja, leider! Ich muss von Montag bis Freitag früh aufstehen. Manchmal muss ich auch am Wochenende früh aufstehen, weil ich einen Job habe. Kannst du am Wochenende ausschlafen?
-
-J: Am Samstag und Sonntag kann ich bis zehn oder elf Uhr schlafen. Das finde ich sehr schön!
-
-C: Was machst du morgen?
-
-J: Morgen frühstücke ich und lerne dann. Was machst du morgen?
-C: Ich muss ein bisschen lernen, und danach möchte ich einkaufen gehen.
+C: Ja, leider! Ich muss von Montag bis Freitag früh aufstehen. Kannst du am Wochenende ausschlafen?  (yes, unfortunately! Monday to Friday. Can you sleep in at weekends?)
+J: Meistens ja — ich kann bis zehn oder elf Uhr schlafen, aber manchmal muss ich am Wochenende im Bahnhof arbeiten.
+C: Und was machst du morgen früh?  (and what are you doing tomorrow morning?)
+J: Morgen früh frühstücke ich zuerst, und dann gehe ich spazieren. Was machst du?
+C: Ich muss ein bisschen lernen, und danach möchte ich einkaufen gehen.  (I have to revise a bit, then I want to go shopping)
 7. Notfall-Koffer (emergency kit — when you're stuck)
 Didn't understand?
 Wie bitte? (sorry? / pardon?)
