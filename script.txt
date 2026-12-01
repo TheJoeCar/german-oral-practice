@@ -131,23 +131,39 @@ C: Alles klar! Mhh, jetzt habe ich schon Hunger!
 5. Familie (family)
 	 	
 	 	
-Sag mal, hast du Geschwister?
-Ja, ich habe einen bruder und eine Schwester. Und du?
-Nein, ich bin einzelkind. Wie viele persone gibt es in deine familie?
-In meine Familie gibt es funf persone. Ich, meine mutter, mein vater und meine Geschwister. Und bei dir?
-Nur zwei. Ich und meine mutter. Wie alt sind deine Eltern?
-Meine mutter ist achtundvierzig und mein vater is funfzig. Und du?
-Meine mutter ist dreiundvierzig.
-Wo wohnt deine Familie?
-Meine Familie wohnt in London, aber ich wohne jetzt in einer anderen Stadt, weil ich studiere.
-Cool! Ich wohne immer noch hier mit meiner Familie. Hast du Haustiere?
-Nein, leider ich habe keine Haustiere.
-Schade, ich habe einen Hund! Er heisst Lexi.
-Lexi, das ist ein shoner Name. Was machst du am Wochenende mit deine familie?
-Am wochenende bleibe ich auf dem Campus, aber ich rufe am Sonntag meine Eltern an. Aber ich mochte nachste woche nach hause Fahren. Und du?
-Am wochenende besuchen wir meine Grosseltern. Danach essen wir zusammen.
-Achso! Wie oft besuchst du deine Familie?
-Leider nur einmal im Monat, weil ich nicht in der Nahe wohne.
+J: Sag mal, hast du Geschwister?
+
+C: Ja, ich habe einen Bruder und eine Schwester. Und du?
+
+J: Nein, ich bin Einzelkind. Wie viele Personen gibt es in deiner Familie?
+
+C: In meiner Familie gibt es fünf Personen: Ich, meine Mutter, mein Vater und meine Geschwister. Und bei dir?
+
+J: Nur zwei. Ich und meine Mutter. Wie alt sind deine Eltern?
+
+C: Meine Mutter ist achtundvierzig und mein Vater ist fünfzig. Und du?
+
+J: Meine Mutter ist dreiundvierzig.
+
+C: Wo wohnt deine Familie?
+
+J: Meine Familie wohnt in London, aber ich wohne jetzt in einer anderen Stadt, weil ich studiere.
+
+C: Cool! Ich wohne immer noch hier mit meiner Familie. Hast du Haustiere?
+
+J: Nein, leider habe ich keine Haustiere.
+
+C: Schade, ich habe einen Hund! Er heißt Lexi.
+
+J: Lexi, das ist ein schöner Name. Was machst du am Wochenende mit deiner Familie?
+
+C: Am Wochenende bleibe ich auf dem Campus, aber ich rufe am Sonntag meine Eltern an. Ich möchte nächste Woche nach Hause fahren. Und du?
+
+J: Ich besuche meine Mutter am Wochenende, danach essen wir zusammen.
+
+C: Achso! Wie oft besuchst du deine Familie?
+
+J: Leider nur einmal im Monat, weil sie weit entfernt wohnt.
 6. Alltag (daily routine)
 C: Wann stehst du gern auf?  (when do you like getting up?)
 J: Normalerweise stehe ich um sieben Uhr auf, aber am Wochenende schlafe ich gern länger. Und du?
